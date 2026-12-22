@@ -36,7 +36,6 @@ final class CardMenuAnchorView: UIView {
     }
 
     func makeCapture(cornerRadius: CGFloat, margin: CGFloat, background: UIColor) -> CardMenuCapture? {
-        guard margin > 0 else { return makeCapture(cornerRadius: cornerRadius) }
         guard let inner = makeCapture(cornerRadius: 0) else { return nil }
         let size = inner.frameInWindow.size
         let card = UIView(frame: CGRect(x: 0, y: 0, width: size.width + margin * 2, height: size.height))

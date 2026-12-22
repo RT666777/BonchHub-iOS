@@ -58,7 +58,6 @@ private struct FeedCardMenuModifier: ViewModifier {
 
     func body(content: Content) -> some View {
         content
-            .background(Color(background))
             .background(CardMenuAnchor(handle: cardAnchor))
             .opacity(opacity)
             .scaleEffect(isPressed && !reduceMotion ? pressedScale : 1)
