@@ -1,0 +1,8 @@
+// Наружу — только C API. C++-заголовок rlottie.h лежит внутри пакета
+// (Sources/RLottie/inc); зонтичного RLottie.h здесь нет намеренно: на
+// нечувствительной к регистру файловой системе он перехватывал бы
+// `#include "rlottie.h"` в исходниках rlottie.
+module RLottie {
+    header "rlottie_capi.h"
+    export *
+}

@@ -1,0 +1,1997 @@
+{
+ "entries": [
+  {
+   "id": "catalog:section.schedule",
+   "kind": "section",
+   "title": "Расписание",
+   "path": [],
+   "icon": "calendar",
+   "color": "blue",
+   "link": "bonchhub-demo://schedule",
+   "keywords": [
+    "пары",
+    "занятия",
+    "расписание группы",
+    "сегодня",
+    "завтра",
+    "неделя"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.messages",
+   "kind": "section",
+   "title": "Сообщения",
+   "path": [],
+   "icon": "bubble.left.and.bubble.right.fill",
+   "color": "green",
+   "link": "bonchhub-demo://messages",
+   "keywords": [
+    "чаты",
+    "переписка",
+    "диалоги"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.profile",
+   "kind": "section",
+   "title": "Профиль",
+   "path": [],
+   "icon": "person.crop.circle.fill",
+   "color": "gray",
+   "link": "bonchhub-demo://profile",
+   "keywords": [
+    "мой профиль",
+    "аккаунт",
+    "настройки",
+    "я"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.menu",
+   "kind": "section",
+   "title": "Меню",
+   "path": [],
+   "icon": "square.grid.2x2.fill",
+   "color": "gray",
+   "link": "bonchhub-demo://menu",
+   "keywords": [
+    "разделы",
+    "все разделы"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.notifications_feed",
+   "kind": "section",
+   "title": "Уведомления",
+   "path": [
+    "Меню"
+   ],
+   "icon": "bell.fill",
+   "color": "red",
+   "link": "bonchhub-demo://menu/notifications",
+   "keywords": [
+    "лента уведомлений",
+    "колокольчик",
+    "что нового",
+    "новое",
+    "события"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -4.0
+  },
+  {
+   "id": "catalog:section.tasks",
+   "kind": "section",
+   "title": "Задачи",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "list.bullet.clipboard.fill",
+   "color": "red",
+   "link": "bonchhub-demo://menu/tasks",
+   "keywords": [
+    "дела",
+    "список дел",
+    "дедлайны",
+    "сроки",
+    "к паре",
+    "напоминания",
+    "todo"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.group",
+   "kind": "section",
+   "title": "Группа",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "megaphone.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://menu/group",
+   "keywords": [
+    "объявления",
+    "староста",
+    "домашка",
+    "домашнее задание",
+    "дз",
+    "одногруппники",
+    "подгруппа"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.diary",
+   "kind": "section",
+   "title": "Дневник",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "book.fill",
+   "color": "green",
+   "link": "bonchhub-demo://menu/diary",
+   "keywords": [
+    "оценки",
+    "отметки",
+    "пропуски",
+    "посещаемость",
+    "журнал",
+    "баллы"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.attestation",
+   "kind": "section",
+   "title": "Аттестация",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "checklist",
+   "color": "indigo",
+   "link": "bonchhub-demo://menu/attestation",
+   "keywords": [
+    "контрольные точки",
+    "кт",
+    "промежуточная аттестация",
+    "допуск"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.zachetka",
+   "kind": "section",
+   "title": "Зачётка",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "list.bullet.rectangle.portrait.fill",
+   "color": "purple",
+   "link": "bonchhub-demo://menu/zachetka",
+   "keywords": [
+    "зачетная книжка",
+    "экзамены",
+    "зачеты",
+    "сессия",
+    "итоговые оценки",
+    "средний балл"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.study_plan",
+   "kind": "section",
+   "title": "Учебный план",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "graduationcap.fill",
+   "color": "pink",
+   "link": "bonchhub-demo://menu/study-plan",
+   "keywords": [
+    "предметы",
+    "дисциплины",
+    "часы",
+    "план обучения",
+    "курсы"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.semester_progress",
+   "kind": "section",
+   "title": "Ход семестра",
+   "path": [
+    "Меню",
+    "Учёба"
+   ],
+   "icon": "list.number",
+   "color": "mint",
+   "link": "bonchhub-demo://menu/semester-progress",
+   "keywords": [
+    "сколько осталось",
+    "прогресс",
+    "неделя семестра",
+    "конец семестра",
+    "сколько пар"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.navigator",
+   "kind": "section",
+   "title": "Навигатор",
+   "path": [
+    "Меню",
+    "Университет"
+   ],
+   "icon": "map.fill",
+   "color": "teal",
+   "link": "bonchhub-demo://menu/navigator",
+   "keywords": [
+    "карта",
+    "схема корпуса",
+    "аудитория",
+    "где",
+    "как пройти",
+    "маршрут",
+    "этаж",
+    "корпус"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.wifi",
+   "kind": "section",
+   "title": "Wi-Fi",
+   "path": [
+    "Меню",
+    "Университет"
+   ],
+   "icon": "wifi",
+   "color": "blue",
+   "link": "bonchhub-demo://menu/wifi",
+   "keywords": [
+    "вайфай",
+    "интернет",
+    "пароль от wi-fi",
+    "сеть университета",
+    "подключиться"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.auto_attendance",
+   "kind": "section",
+   "title": "Автопосещение",
+   "path": [
+    "Меню",
+    "Университет"
+   ],
+   "icon": "checkmark.circle.badge.questionmark.fill",
+   "color": "green",
+   "link": "bonchhub-demo://menu/auto-attendance",
+   "keywords": [
+    "автоотметка",
+    "отметиться",
+    "посещение",
+    "автомарк",
+    "отметка на паре"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.teachers",
+   "kind": "section",
+   "title": "Преподаватели",
+   "path": [
+    "Меню",
+    "Университет"
+   ],
+   "icon": "person.text.rectangle.fill",
+   "color": "orange",
+   "link": "bonchhub-demo://menu/teachers",
+   "keywords": [
+    "преподы",
+    "справочник",
+    "отзывы о преподавателях",
+    "кафедра",
+    "лектор"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.feed",
+   "kind": "section",
+   "title": "Лента",
+   "path": [
+    "Меню",
+    "Сообщество"
+   ],
+   "icon": "text.bubble.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://menu/feed",
+   "keywords": [
+    "посты",
+    "записи",
+    "новости",
+    "опросы"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.dating",
+   "kind": "section",
+   "title": "Знакомства",
+   "path": [
+    "Меню",
+    "Сообщество"
+   ],
+   "icon": "heart.fill",
+   "color": "pink",
+   "link": "bonchhub-demo://menu/dating",
+   "keywords": [
+    "анкеты",
+    "симпатии",
+    "пара",
+    "дейтинг",
+    "лайки"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.public_users",
+   "kind": "section",
+   "title": "Пользователи",
+   "path": [
+    "Меню",
+    "Сообщество"
+   ],
+   "icon": "person.2.fill",
+   "color": "cyan",
+   "link": "bonchhub-demo://menu/users",
+   "keywords": [
+    "люди",
+    "каталог",
+    "найти человека",
+    "студенты"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.statistics",
+   "kind": "section",
+   "title": "Статистика",
+   "path": [
+    "Меню",
+    "Сообщество"
+   ],
+   "icon": "chart.bar.xaxis",
+   "color": "gray",
+   "link": "bonchhub-demo://menu/statistics",
+   "keywords": [
+    "рейтинг",
+    "топ",
+    "лидерборд",
+    "прогульщики",
+    "цифры"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.teacher_chats",
+   "kind": "section",
+   "title": "Переписка с преподавателями",
+   "path": [
+    "Сообщения"
+   ],
+   "icon": "envelope.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://messages/teachers",
+   "keywords": [
+    "письма",
+    "сообщения из лк",
+    "написать преподавателю",
+    "входящие"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.user_chats",
+   "kind": "section",
+   "title": "Личные диалоги",
+   "path": [
+    "Сообщения"
+   ],
+   "icon": "bubble.left.and.bubble.right.fill",
+   "color": "green",
+   "link": "bonchhub-demo://messages/users",
+   "keywords": [
+    "чаты",
+    "личка",
+    "написать",
+    "диалоги"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.group_files",
+   "kind": "section",
+   "title": "Файлы группы",
+   "path": [
+    "Сообщения"
+   ],
+   "icon": "folder.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://messages/files",
+   "keywords": [
+    "файлы",
+    "документы",
+    "методички",
+    "материалы"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:setting.university_account",
+   "kind": "setting",
+   "title": "Личный кабинет",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "building.columns.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile?highlight=university-account",
+   "keywords": [
+    "лк",
+    "привязать кабинет",
+    "привязка",
+    "пароль от лк",
+    "логин",
+    "вход в лк",
+    "отвязать",
+    "сут"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.username",
+   "kind": "section",
+   "title": "Имя пользователя",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "at",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/username",
+   "keywords": [
+    "юзернейм",
+    "ник",
+    "никнейм",
+    "username",
+    "@",
+    "ссылка на профиль"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.friends",
+   "kind": "section",
+   "title": "Друзья",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "person.2.fill",
+   "color": "pink",
+   "link": "bonchhub-demo://profile/friends",
+   "keywords": [
+    "подписки",
+    "подписчики",
+    "френды"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.friend_requests",
+   "kind": "section",
+   "title": "Заявки в друзья",
+   "path": [
+    "Профиль",
+    "Друзья"
+   ],
+   "icon": "person.badge.plus",
+   "color": "pink",
+   "link": "bonchhub-demo://profile/friends/requests",
+   "keywords": [
+    "входящие заявки",
+    "запросы в друзья"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.notification_settings",
+   "kind": "section",
+   "title": "Настройки уведомлений",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "bell.badge.fill",
+   "color": "red",
+   "link": "bonchhub-demo://profile/notifications",
+   "keywords": [
+    "уведомления",
+    "пуши",
+    "оповещения",
+    "звук",
+    "push"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.privacy",
+   "kind": "section",
+   "title": "Приватность",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "hand.raised.fill",
+   "color": "gray",
+   "link": "bonchhub-demo://profile/privacy",
+   "keywords": [
+    "конфиденциальность",
+    "кто видит",
+    "скрыть",
+    "безопасность"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.app_settings",
+   "kind": "section",
+   "title": "Приложение",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "gearshape.fill",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/app",
+   "keywords": [
+    "настройки приложения",
+    "общие",
+    "параметры",
+    "settings"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.academic_info",
+   "kind": "section",
+   "title": "Учебные сведения",
+   "path": [
+    "Профиль",
+    "Приватность"
+   ],
+   "icon": "graduationcap.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/academic-info",
+   "keywords": [
+    "группа в профиле",
+    "курс",
+    "факультет",
+    "показывать группу"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:action.suggest",
+   "kind": "action",
+   "title": "Предложить улучшение",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "info.bubble",
+   "color": "accent",
+   "link": "bonchhub-demo://suggestion",
+   "keywords": [
+    "идея",
+    "предложение",
+    "фидбек",
+    "сообщить об ошибке",
+    "баг",
+    "пожелание",
+    "обратная связь"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.my_suggestions",
+   "kind": "section",
+   "title": "Мои предложения",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "list.bullet.rectangle.portrait",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/my-suggestions",
+   "keywords": [
+    "мои идеи",
+    "статус предложения",
+    "обращения"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.roadmap",
+   "kind": "section",
+   "title": "Дорожная карта",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "point.topleft.down.to.point.bottomright.curvepath",
+   "color": "teal",
+   "link": "bonchhub-demo://profile/roadmap",
+   "keywords": [
+    "планы",
+    "что будет",
+    "обновления",
+    "новые версии",
+    "роадмап"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:setting.notifications.master",
+   "kind": "setting",
+   "title": "Уведомления",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений"
+   ],
+   "icon": "bell.fill",
+   "color": "red",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-master",
+   "keywords": [
+    "все уведомления",
+    "выключить уведомления",
+    "push",
+    "пуши"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.notifications.class_start",
+   "kind": "setting",
+   "title": "Начало занятий",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Расписание"
+   ],
+   "icon": "calendar.badge.clock",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-class-start",
+   "keywords": [
+    "напоминание о паре",
+    "перед парой",
+    "начало пары"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.class_start_lead",
+   "kind": "setting",
+   "title": "Напоминать за",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Расписание"
+   ],
+   "icon": "timer",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-class-start-lead",
+   "keywords": [
+    "за сколько минут",
+    "минут до пары",
+    "заранее",
+    "время напоминания"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.schedule_changes",
+   "kind": "setting",
+   "title": "Изменения расписания",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Расписание"
+   ],
+   "icon": "arrow.triangle.2.circlepath",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-schedule-changes",
+   "keywords": [
+    "перенос пары",
+    "отмена пары",
+    "замена",
+    "изменения в расписании"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.diary",
+   "kind": "setting",
+   "title": "Оценки на занятиях",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "rosette",
+   "color": "purple",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-diary",
+   "keywords": [
+    "оценки",
+    "новая оценка",
+    "отметки"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.absence",
+   "kind": "setting",
+   "title": "Пропуски",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "xmark.circle.fill",
+   "color": "red",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-absence",
+   "keywords": [
+    "прогулы",
+    "энки",
+    "н-ки",
+    "отсутствие"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.zachetka",
+   "kind": "setting",
+   "title": "Оценки в зачётке",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "list.bullet.rectangle.portrait.fill",
+   "color": "purple",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-zachetka",
+   "keywords": [
+    "экзамен",
+    "зачет",
+    "сессия"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.attestation",
+   "kind": "setting",
+   "title": "Аттестации",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "chart.bar.doc.horizontal.fill",
+   "color": "teal",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-attestation",
+   "keywords": [
+    "кт",
+    "контрольные точки"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.group_files",
+   "kind": "setting",
+   "title": "Файлы группы",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "folder.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-group-files",
+   "keywords": [
+    "новые файлы",
+    "документы"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.teacher_messages",
+   "kind": "setting",
+   "title": "Сообщения от преподавателей",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "envelope.fill",
+   "color": "green",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-teacher-messages",
+   "keywords": [
+    "письма",
+    "письмо от преподавателя",
+    "лк сообщения"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.auto_attendance",
+   "kind": "setting",
+   "title": "Автопосещение",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Учёба"
+   ],
+   "icon": "checkmark.seal.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-auto-attendance",
+   "keywords": [
+    "автоотметка"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.group_announcements",
+   "kind": "setting",
+   "title": "Объявления группы",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Группа"
+   ],
+   "icon": "megaphone.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-group-announcements",
+   "keywords": [
+    "староста",
+    "важные объявления"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.group_homework",
+   "kind": "setting",
+   "title": "Задания группы",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Группа"
+   ],
+   "icon": "book.closed.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-group-homework",
+   "keywords": [
+    "дз",
+    "домашка",
+    "домашнее задание",
+    "сводка на завтра"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.messenger",
+   "kind": "setting",
+   "title": "Сообщения в мессенджере",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Общение"
+   ],
+   "icon": "bubble.left.and.bubble.right.fill",
+   "color": "mint",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-messenger",
+   "keywords": [
+    "личные сообщения",
+    "чаты",
+    "новое сообщение"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.friend_requests",
+   "kind": "setting",
+   "title": "Заявки в друзья",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Общение"
+   ],
+   "icon": "person.2.fill",
+   "color": "pink",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-friend-requests",
+   "keywords": [
+    "подписка",
+    "новый подписчик"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.review_replies",
+   "kind": "setting",
+   "title": "Ответы к отзывам",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Общение"
+   ],
+   "icon": "text.bubble.fill",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-review-replies",
+   "keywords": [
+    "комментарии к отзыву",
+    "ответ на отзыв"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.wall_posts",
+   "kind": "setting",
+   "title": "Записи на моей стене",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Стена"
+   ],
+   "icon": "square.and.pencil",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-wall-posts",
+   "keywords": [
+    "стена",
+    "запись"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.wall_comments",
+   "kind": "setting",
+   "title": "Комментарии на стене",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Стена"
+   ],
+   "icon": "bubble.left.and.bubble.right.fill",
+   "color": "teal",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-wall-comments",
+   "keywords": [
+    "комментарий",
+    "стена"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.feed_replies",
+   "kind": "setting",
+   "title": "Ответы в ленте",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Лента"
+   ],
+   "icon": "arrowshape.turn.up.left.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-feed-replies",
+   "keywords": [
+    "ответ на пост",
+    "лента"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.suggestion_status",
+   "kind": "setting",
+   "title": "Статус моих предложений",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Предложения"
+   ],
+   "icon": "lightbulb.max.fill",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-suggestion-status",
+   "keywords": [
+    "предложения",
+    "обращения"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.notifications.full_text",
+   "kind": "setting",
+   "title": "Показывать текст",
+   "path": [
+    "Профиль",
+    "Настройки уведомлений",
+    "Содержимое"
+   ],
+   "icon": "eye.fill",
+   "color": "gray",
+   "link": "bonchhub-demo://profile/notifications?highlight=notifications-full-text",
+   "keywords": [
+    "превью",
+    "текст в уведомлении",
+    "скрыть текст",
+    "предпросмотр"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": -8.0
+  },
+  {
+   "id": "catalog:setting.privacy.public_profile",
+   "kind": "setting",
+   "title": "Публичный профиль",
+   "path": [
+    "Профиль",
+    "Приватность"
+   ],
+   "icon": "lock.fill",
+   "color": "gray",
+   "link": "bonchhub-demo://profile/privacy?highlight=public-profile",
+   "keywords": [
+    "скрыть профиль",
+    "открытый профиль",
+    "закрытый профиль",
+    "найти меня",
+    "поиск по мне"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.privacy.wall_posting",
+   "kind": "setting",
+   "title": "Кто может писать",
+   "path": [
+    "Профиль",
+    "Приватность",
+    "Стена"
+   ],
+   "icon": "square.and.pencil",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/privacy?highlight=privacy-wall-posting",
+   "keywords": [
+    "писать на стене",
+    "записи на стене",
+    "стена"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.privacy.wall_comments",
+   "kind": "setting",
+   "title": "Кто может комментировать",
+   "path": [
+    "Профиль",
+    "Приватность",
+    "Стена"
+   ],
+   "icon": "bubble.left.and.bubble.right.fill",
+   "color": "teal",
+   "link": "bonchhub-demo://profile/privacy?highlight=privacy-wall-comments",
+   "keywords": [
+    "комментарии на стене",
+    "стена"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.privacy.group_invites",
+   "kind": "setting",
+   "title": "Добавлять в группы",
+   "path": [
+    "Профиль",
+    "Приватность",
+    "Группы"
+   ],
+   "icon": "person.3.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/privacy?highlight=privacy-group-invites",
+   "keywords": [
+    "приглашения в группы",
+    "групповые чаты",
+    "кто может добавить"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.privacy.leaderboard",
+   "kind": "setting",
+   "title": "Показывать в лидерборде",
+   "path": [
+    "Профиль",
+    "Приватность"
+   ],
+   "icon": "list.number",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/privacy?highlight=privacy-leaderboard",
+   "keywords": [
+    "рейтинг",
+    "топ",
+    "топ прогулов",
+    "лидерборд"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.privacy.online_status",
+   "kind": "setting",
+   "title": "Показывать статус в сети",
+   "path": [
+    "Профиль",
+    "Приватность"
+   ],
+   "icon": "dot.radiowaves.left.and.right",
+   "color": "green",
+   "link": "bonchhub-demo://profile/privacy?highlight=privacy-online-status",
+   "keywords": [
+    "онлайн",
+    "в сети",
+    "был в сети",
+    "последний визит",
+    "last seen",
+    "невидимка"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.app.haptics",
+   "kind": "setting",
+   "title": "Вибрация",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "iphone.gen3",
+   "color": "indigo",
+   "link": "bonchhub-demo://profile/app?highlight=app-haptics",
+   "keywords": [
+    "вибро",
+    "тактильный отклик",
+    "хаптик",
+    "отдача",
+    "виброотклик"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.app.animations",
+   "kind": "setting",
+   "title": "Анимации",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "sparkles",
+   "color": "purple",
+   "link": "bonchhub-demo://profile/app?highlight=app-animations",
+   "keywords": [
+    "анимация",
+    "плавность",
+    "эффекты",
+    "уменьшить движение"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.app.icon",
+   "kind": "setting",
+   "title": "Иконка приложения",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "square.dashed.inset.filled",
+   "color": "pink",
+   "link": "bonchhub-demo://profile/app?highlight=app-icon",
+   "keywords": [
+    "значок",
+    "логотип",
+    "иконка",
+    "внешний вид",
+    "icon"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.app.lk_direct",
+   "kind": "setting",
+   "title": "Запросы к ЛК с телефона",
+   "path": [
+    "Профиль",
+    "Приложение",
+    "Личный кабинет"
+   ],
+   "icon": "iphone.radiowaves.left.and.right",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/app?highlight=app-lk-direct",
+   "keywords": [
+    "лк не работает",
+    "напрямую",
+    "сервер не достаёт",
+    "пароль от лк"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.app.skip_weekends",
+   "kind": "setting",
+   "title": "Пропускать выходные",
+   "path": [
+    "Профиль",
+    "Приложение",
+    "Расписание"
+   ],
+   "icon": "forward.fill",
+   "color": "orange",
+   "link": "bonchhub-demo://profile/app?highlight=app-skip-weekends",
+   "keywords": [
+    "выходные",
+    "суббота",
+    "воскресенье",
+    "дни без пар"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.calendar_sync",
+   "kind": "section",
+   "title": "Пары в Календаре",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "calendar",
+   "color": "red",
+   "link": "bonchhub-demo://profile/calendar",
+   "keywords": [
+    "календарь",
+    "ical",
+    "синхронизация",
+    "экспорт",
+    "apple calendar",
+    "календарь iphone"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:setting.calendar.alarm",
+   "kind": "setting",
+   "title": "Напоминание",
+   "path": [
+    "Профиль",
+    "Приложение",
+    "Пары в Календаре"
+   ],
+   "icon": "alarm",
+   "color": "red",
+   "link": "bonchhub-demo://profile/calendar?highlight=calendar-alarm",
+   "keywords": [
+    "напоминание в календаре",
+    "оповещение календаря"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.calendar.notes",
+   "kind": "setting",
+   "title": "Мои заметки к парам",
+   "path": [
+    "Профиль",
+    "Приложение",
+    "Пары в Календаре"
+   ],
+   "icon": "note.text",
+   "color": "yellow",
+   "link": "bonchhub-demo://profile/calendar?highlight=calendar-notes",
+   "keywords": [
+    "заметки",
+    "заметки в календаре"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.terms",
+   "kind": "section",
+   "title": "Условия использования",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "doc.text.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/app?highlight=app-terms",
+   "keywords": [
+    "правила",
+    "соглашение",
+    "пользовательское соглашение"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:section.about",
+   "kind": "section",
+   "title": "О приложении",
+   "path": [
+    "Профиль",
+    "Приложение"
+   ],
+   "icon": "info.circle",
+   "color": "accent",
+   "link": "bonchhub-demo://profile/app?highlight=app-about",
+   "keywords": [
+    "версия",
+    "about",
+    "разработчик",
+    "информация"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.account.sign_out",
+   "kind": "setting",
+   "title": "Выйти",
+   "path": [
+    "Профиль",
+    "Настройки аккаунта"
+   ],
+   "icon": "rectangle.portrait.and.arrow.right",
+   "color": "red",
+   "link": "bonchhub-demo://profile?highlight=account-sign-out",
+   "keywords": [
+    "выход",
+    "логаут",
+    "выйти из аккаунта",
+    "сменить аккаунт"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:setting.account.delete",
+   "kind": "setting",
+   "title": "Удалить аккаунт",
+   "path": [
+    "Профиль",
+    "Настройки аккаунта"
+   ],
+   "icon": "trash.fill",
+   "color": "red",
+   "link": "bonchhub-demo://profile?highlight=account-delete",
+   "keywords": [
+    "удаление аккаунта",
+    "стереть данные",
+    "удалить профиль"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.task_create",
+   "kind": "action",
+   "title": "Новая задача",
+   "path": [
+    "Задачи"
+   ],
+   "icon": "plus.circle.fill",
+   "color": "red",
+   "link": "bonchhub-demo://menu/tasks",
+   "keywords": [
+    "добавить задачу",
+    "создать задачу",
+    "записать дело",
+    "напомнить"
+   ],
+   "availability": "always",
+   "action": "task.create",
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.link_account",
+   "kind": "action",
+   "title": "Привязать личный кабинет",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "link",
+   "color": "blue",
+   "link": "bonchhub-demo://profile?highlight=university-account",
+   "keywords": [
+    "привязать лк",
+    "войти в лк",
+    "подключить кабинет"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.schedule_changes",
+   "kind": "action",
+   "title": "Изменения в расписании",
+   "path": [
+    "Расписание"
+   ],
+   "icon": "arrow.triangle.2.circlepath",
+   "color": "blue",
+   "link": "bonchhub-demo://schedule/changes",
+   "keywords": [
+    "переносы",
+    "отмены",
+    "что изменилось",
+    "замены"
+   ],
+   "availability": "always",
+   "action": null,
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.change_group",
+   "kind": "action",
+   "title": "Сменить группу",
+   "path": [
+    "Расписание"
+   ],
+   "icon": "person.3.sequence.fill",
+   "color": "blue",
+   "link": "bonchhub-demo://schedule",
+   "keywords": [
+    "другая группа",
+    "выбрать группу",
+    "расписание другой группы",
+    "поменять группу"
+   ],
+   "availability": "always",
+   "action": "schedule.change_group",
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.username_qr",
+   "kind": "action",
+   "title": "Мой QR-код",
+   "path": [
+    "Профиль",
+    "Имя пользователя"
+   ],
+   "icon": "qrcode",
+   "color": "blue",
+   "link": "bonchhub-demo://profile/username",
+   "keywords": [
+    "qr",
+    "куар",
+    "поделиться профилем",
+    "ссылка на меня"
+   ],
+   "availability": "always",
+   "action": "profile.qr",
+   "boost": 0.0
+  },
+  {
+   "id": "catalog:action.edit_profile",
+   "kind": "action",
+   "title": "Изменить профиль",
+   "path": [
+    "Профиль"
+   ],
+   "icon": "pencil",
+   "color": "blue",
+   "link": "bonchhub-demo://profile",
+   "keywords": [
+    "фото профиля",
+    "аватар",
+    "аватарка",
+    "о себе",
+    "имя",
+    "статус",
+    "редактировать профиль"
+   ],
+   "availability": "always",
+   "action": "profile.edit",
+   "boost": 0.0
+  }
+ ],
+ "synonyms": [
+  [
+   "настройки",
+   "settings",
+   "параметры",
+   "опции",
+   "preferences",
+   "конфигурация"
+  ],
+  [
+   "уведомления",
+   "пуш",
+   "пуши",
+   "push",
+   "пушы",
+   "оповещения",
+   "нотификации",
+   "notifications",
+   "напоминалки"
+  ],
+  [
+   "wi-fi",
+   "wifi",
+   "вайфай",
+   "вай фай",
+   "вифи",
+   "вафля",
+   "интернет",
+   "вайфай сут"
+  ],
+  [
+   "личный кабинет",
+   "лк",
+   "lk",
+   "кабинет",
+   "сут",
+   "lk sut",
+   "лк сут"
+  ],
+  [
+   "преподаватели",
+   "препод",
+   "преподы",
+   "преподаватель",
+   "учитель",
+   "учителя",
+   "педагог",
+   "лектор"
+  ],
+  [
+   "расписание",
+   "пары",
+   "занятия",
+   "раписание",
+   "росписание",
+   "schedule"
+  ],
+  [
+   "задачи",
+   "дела",
+   "todo",
+   "тудушки",
+   "список дел",
+   "напоминания"
+  ],
+  [
+   "задания группы",
+   "дз",
+   "домашка",
+   "домашнее задание",
+   "домашние задания",
+   "домашнее"
+  ],
+  [
+   "приватность",
+   "конфиденциальность",
+   "privacy",
+   "скрытность",
+   "видимость"
+  ],
+  [
+   "иконка приложения",
+   "значок",
+   "иконка",
+   "логотип",
+   "icon"
+  ],
+  [
+   "выйти",
+   "выход",
+   "логаут",
+   "logout",
+   "разлогиниться",
+   "выйти из аккаунта"
+  ],
+  [
+   "удалить аккаунт",
+   "удаление аккаунта",
+   "стереть аккаунт",
+   "удалить профиль",
+   "удалить себя"
+  ],
+  [
+   "пары в календаре",
+   "календарь",
+   "calendar",
+   "ical",
+   "экспорт расписания"
+  ],
+  [
+   "зачетка",
+   "зачетная книжка",
+   "зачетки",
+   "сессия",
+   "экзамены",
+   "итоговые оценки"
+  ],
+  [
+   "дневник",
+   "оценки",
+   "отметки",
+   "журнал",
+   "посещаемость"
+  ],
+  [
+   "пропуски",
+   "прогулы",
+   "пропущенные",
+   "энки",
+   "н-ки",
+   "нки"
+  ],
+  [
+   "сообщения",
+   "чаты",
+   "чат",
+   "переписка",
+   "мессенджер",
+   "лички",
+   "личка",
+   "диалоги"
+  ],
+  [
+   "друзья",
+   "френды",
+   "подписки",
+   "подписчики",
+   "заявки"
+  ],
+  [
+   "навигатор",
+   "карта",
+   "схема корпуса",
+   "аудитории",
+   "где аудитория",
+   "как пройти"
+  ],
+  [
+   "вибрация",
+   "вибро",
+   "тактильный отклик",
+   "хаптик",
+   "haptic",
+   "отдача"
+  ],
+  [
+   "анимации",
+   "анимация",
+   "плавность",
+   "эффекты"
+  ],
+  [
+   "лента",
+   "посты",
+   "новости",
+   "feed"
+  ],
+  [
+   "знакомства",
+   "дейтинг",
+   "dating",
+   "анкеты",
+   "тиндер"
+  ],
+  [
+   "предложить улучшение",
+   "предложение",
+   "идея",
+   "фидбек",
+   "отзыв о приложении",
+   "пожелание",
+   "баг",
+   "ошибка"
+  ],
+  [
+   "о приложении",
+   "версия",
+   "about",
+   "информация о приложении"
+  ],
+  [
+   "автопосещение",
+   "автоотметка",
+   "автомарк",
+   "automark",
+   "отметка на паре"
+  ],
+  [
+   "статус в сети",
+   "онлайн",
+   "в сети",
+   "был в сети",
+   "last seen"
+  ],
+  [
+   "имя пользователя",
+   "юзернейм",
+   "username",
+   "ник",
+   "никнейм",
+   "юзер"
+  ],
+  [
+   "публичный профиль",
+   "открытый профиль",
+   "скрыть профиль",
+   "видимость профиля"
+  ],
+  [
+   "аттестация",
+   "аттестации",
+   "промежуточная аттестация",
+   "кт",
+   "контрольная точка"
+  ],
+  [
+   "учебный план",
+   "план обучения",
+   "предметы",
+   "дисциплины"
+  ],
+  [
+   "файлы группы",
+   "файлы",
+   "документы",
+   "методички"
+  ],
+  [
+   "статистика",
+   "стата",
+   "рейтинг",
+   "топ",
+   "лидерборд"
+  ]
+ ],
+ "stopwords": [
+  "а",
+  "бы",
+  "в",
+  "во",
+  "где",
+  "для",
+  "есть",
+  "же",
+  "здесь",
+  "и",
+  "к",
+  "как",
+  "ко",
+  "ли",
+  "меня",
+  "мне",
+  "мое",
+  "можно",
+  "мои",
+  "моих",
+  "мой",
+  "моя",
+  "на",
+  "надо",
+  "нужно",
+  "о",
+  "об",
+  "от",
+  "по",
+  "пожалуйста",
+  "про",
+  "с",
+  "со",
+  "тут",
+  "у",
+  "хочу",
+  "что",
+  "чтобы",
+  "это",
+  "этот",
+  "я"
+ ],
+ "intents": [
+  "off",
+  "on",
+  "вкл",
+  "включение",
+  "включи",
+  "включить",
+  "выкл",
+  "выключи",
+  "выключить",
+  "глянуть",
+  "зайти",
+  "измени",
+  "изменить",
+  "найди",
+  "найти",
+  "настроить",
+  "настрой",
+  "отключение",
+  "отключи",
+  "отключить",
+  "открой",
+  "открыть",
+  "перейти",
+  "покажи",
+  "показать",
+  "поменяй",
+  "поменять",
+  "посмотреть",
+  "поставить",
+  "поставь",
+  "сделай",
+  "сделать",
+  "смени",
+  "сменить",
+  "убери",
+  "убрать"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "bonchhub-preview.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

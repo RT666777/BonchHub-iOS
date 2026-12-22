@@ -1,0 +1,37 @@
+# Build output
+build/
+.build/
+.build-obj/
+
+# Xcode / Swift local caches
+.derived-data/
+.deriveddata/
+.deriveddata-*/
+.swift-module-cache/
+
+# Optional user-local Xcode data
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Stray Redis dump (local tooling)
+dump.rdb
+
+# XcodeBuildMCP (локальные дефолты, UDID симулятора)
+.xcodebuildmcp/
+
+# Скачанный источник ассетов навигатора (Tools/build_map_assets.py --fetch)
+Tools/.navigator-source/
+Configuration/Local.xcconfig
+
+.DS_Store
+.swiftpm/
+*.p8
+*.p12
+*.mobileprovision
+.env
+
+# Personal agent settings
+.claude/settings.local.json
+CLAUDE.local.md

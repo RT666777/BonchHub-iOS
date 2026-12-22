@@ -1,0 +1,23 @@
+name: Идея / Feature idea
+description: Предложить улучшение
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу студента это решает / What student problem does it solve
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Как это могло бы выглядеть / How it could look
+      description: На каком экране и что меняется. Наброски приветствуются. / Which screen changes and how. Sketches are welcome.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Участие / Contributing
+      options:
+        - label: Готов сделать сам / I can work on it

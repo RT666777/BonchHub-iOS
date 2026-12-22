@@ -1,0 +1,28 @@
+name: Setup from a clean Mac
+on:
+  push:
+    branches: [main]
+    paths: [Scripts/setup.sh, Scripts/demo.sh, Scripts/xcode_env.sh, .github/workflows/setup.yml]
+  pull_request:
+    paths: [Scripts/setup.sh, Scripts/demo.sh, Scripts/xcode_env.sh, .github/workflows/setup.yml]
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  setup:
+    runs-on: macos-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: bash Scripts/setup.sh
+        env:
+          WAIT: 40
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshot
+          path: build/screenshots

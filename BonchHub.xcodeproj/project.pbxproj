@@ -1,0 +1,973 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		961260612EF2FAC400C7F08C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 961260252EF2F6F300C7F08C /* WidgetKit.framework */; };
+		961260622EF2FAC400C7F08C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 961260272EF2F6F400C7F08C /* SwiftUI.framework */; };
+		9612606F2EF2FAC500C7F08C /* widgetspbgutExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 961260602EF2FAC400C7F08C /* widgetspbgutExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		961260752EF33C3B00C7F08C /* SharedScheduleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 961260742EF33C3B00C7F08C /* SharedScheduleManager.swift */; };
+		961260772EF33C8E00C7F08C /* SharedScheduleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 961260742EF33C3B00C7F08C /* SharedScheduleManager.swift */; };
+		9686F94C2F575B58000BF370 /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9686F94B2F575B58000BF370 /* WatchSessionManager.swift */; };
+		9686F94D2F575B58000BF370 /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9686F94B2F575B58000BF370 /* WatchSessionManager.swift */; };
+		9686F94E2F575B58000BF370 /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9686F94B2F575B58000BF370 /* WatchSessionManager.swift */; };
+		96AB00012F94B0000000B001 /* RLottie in Frameworks */ = {isa = PBXBuildFile; productRef = 96AB00012F94B0000000B002 /* RLottie */; };
+		96EE95382F5755A500FADAC7 /* WatchOSWidget Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 96EE952E2F5755A500FADAC7 /* WatchOSWidget Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		96EE95422F5755E200FADAC7 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 961260252EF2F6F300C7F08C /* WidgetKit.framework */; };
+		96EE95432F5755E200FADAC7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 961260272EF2F6F400C7F08C /* SwiftUI.framework */; };
+		96EE95502F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 96EE95412F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9612606D2EF2FAC500C7F08C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 968320262ED9DF4F00B9748C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9612605F2EF2FAC400C7F08C;
+			remoteInfo = widgetspbgutExtension;
+		};
+		96EE95362F5755A500FADAC7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 968320262ED9DF4F00B9748C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96EE952D2F5755A500FADAC7;
+			remoteInfo = "WatchOSWidget Watch App";
+		};
+		96EE954E2F5755E200FADAC7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 968320262ED9DF4F00B9748C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 96EE95402F5755E200FADAC7;
+			remoteInfo = WatchOSWidgetExtensionExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9612603E2EF2F6F500C7F08C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9612606F2EF2FAC500C7F08C /* widgetspbgutExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE95392F5755A500FADAC7 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				96EE95382F5755A500FADAC7 /* WatchOSWidget Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE95552F5755E200FADAC7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				96EE95502F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		961260252EF2F6F300C7F08C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		961260272EF2F6F400C7F08C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		961260602EF2FAC400C7F08C /* widgetspbgutExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = widgetspbgutExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		961260742EF33C3B00C7F08C /* SharedScheduleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedScheduleManager.swift; sourceTree = "<group>"; };
+		9612607C2EF40BC700C7F08C /* widgetspbgutExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = widgetspbgutExtension.entitlements; sourceTree = "<group>"; };
+		9683202E2ED9DF4F00B9748C /* BonchHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BonchHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9686F94B2F575B58000BF370 /* WatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		96D4E4B22F576B21005EDBDB /* WatchOSWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WatchOSWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+		96EE952E2F5755A500FADAC7 /* WatchOSWidget Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchOSWidget Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		96EE95412F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WatchOSWidgetExtensionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+B0AC00000000000000000001 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configuration/Base.xcconfig; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		961260732EF2FAC500C7F08C /* Exceptions for "widgetspbgut" folder in "widgetspbgutExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9612605F2EF2FAC400C7F08C /* widgetspbgutExtension */;
+		};
+		961260792EF33D0A00C7F08C /* Exceptions for "BonchHub" folder in "widgetspbgutExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Extensions/Formatters.swift,
+				Models/AcademicInfo.swift,
+				Models/AuthModels.swift,
+				Models/Lesson.swift,
+				Models/LessonTime.swift,
+				Models/ScheduleModels.swift,
+				Models/SuggestionModels.swift,
+				Models/UserModels.swift,
+				Models/UtilsModels.swift,
+				Tasks/TaskBuckets.swift,
+				Tasks/TaskModels.swift,
+				Tasks/TaskWidgetBridge.swift,
+				Tasks/TaskWidgetIntents.swift,
+			);
+			target = 9612605F2EF2FAC400C7F08C /* widgetspbgutExtension */;
+		};
+		9691AE832EDB402A004CD205 /* Exceptions for "BonchHub" folder in "BonchHub" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9683202D2ED9DF4F00B9748C /* BonchHub */;
+		};
+		96EE95542F5755E200FADAC7 /* Exceptions for "WatchOSWidgetExtension" folder in "WatchOSWidgetExtensionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 96EE95402F5755E200FADAC7 /* WatchOSWidgetExtensionExtension */;
+		};
+		96EE95592F57598000FADAC7 /* Exceptions for "BonchHub" folder in "WatchOSWidgetExtensionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Extensions/Formatters.swift,
+				Models/AcademicInfo.swift,
+				Models/Lesson.swift,
+				Models/LessonTime.swift,
+				Models/ScheduleModels.swift,
+				Models/UserModels.swift,
+				Models/UtilsModels.swift,
+			);
+			target = 96EE95402F5755E200FADAC7 /* WatchOSWidgetExtensionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		961260632EF2FAC400C7F08C /* widgetspbgut */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				961260732EF2FAC500C7F08C /* Exceptions for "widgetspbgut" folder in "widgetspbgutExtension" target */,
+			);
+			path = widgetspbgut;
+			sourceTree = "<group>";
+		};
+		968320302ED9DF4F00B9748C /* BonchHub */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9691AE832EDB402A004CD205 /* Exceptions for "BonchHub" folder in "BonchHub" target */,
+				961260792EF33D0A00C7F08C /* Exceptions for "BonchHub" folder in "widgetspbgutExtension" target */,
+				96EE95592F57598000FADAC7 /* Exceptions for "BonchHub" folder in "WatchOSWidgetExtensionExtension" target */,
+			);
+			path = BonchHub;
+			sourceTree = "<group>";
+		};
+		96EE952F2F5755A500FADAC7 /* WatchOSWidget Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WatchOSWidget Watch App";
+			sourceTree = "<group>";
+		};
+		96EE95442F5755E200FADAC7 /* WatchOSWidgetExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				96EE95542F5755E200FADAC7 /* Exceptions for "WatchOSWidgetExtension" folder in "WatchOSWidgetExtensionExtension" target */,
+			);
+			path = WatchOSWidgetExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9612605D2EF2FAC400C7F08C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				961260622EF2FAC400C7F08C /* SwiftUI.framework in Frameworks */,
+				961260612EF2FAC400C7F08C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9683202B2ED9DF4F00B9748C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96AB00012F94B0000000B001 /* RLottie in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE952B2F5755A500FADAC7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE953E2F5755E200FADAC7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96EE95432F5755E200FADAC7 /* SwiftUI.framework in Frameworks */,
+				96EE95422F5755E200FADAC7 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		961260242EF2F6F300C7F08C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				961260252EF2F6F300C7F08C /* WidgetKit.framework */,
+				961260272EF2F6F400C7F08C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		968320252ED9DF4F00B9748C = {
+			isa = PBXGroup;
+			children = (
+				96D4E4B22F576B21005EDBDB /* WatchOSWidgetExtensionExtension.entitlements */,
+				9686F94B2F575B58000BF370 /* WatchSessionManager.swift */,
+				9612607C2EF40BC700C7F08C /* widgetspbgutExtension.entitlements */,
+				968320302ED9DF4F00B9748C /* BonchHub */,
+				961260632EF2FAC400C7F08C /* widgetspbgut */,
+				96EE952F2F5755A500FADAC7 /* WatchOSWidget Watch App */,
+				96EE95442F5755E200FADAC7 /* WatchOSWidgetExtension */,
+				961260242EF2F6F300C7F08C /* Frameworks */,
+				9683202F2ED9DF4F00B9748C /* Products */,
+				961260742EF33C3B00C7F08C /* SharedScheduleManager.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		9683202F2ED9DF4F00B9748C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9683202E2ED9DF4F00B9748C /* BonchHub.app */,
+				961260602EF2FAC400C7F08C /* widgetspbgutExtension.appex */,
+				96EE952E2F5755A500FADAC7 /* WatchOSWidget Watch App.app */,
+				96EE95412F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9612605F2EF2FAC400C7F08C /* widgetspbgutExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 961260702EF2FAC500C7F08C /* Build configuration list for PBXNativeTarget "widgetspbgutExtension" */;
+			buildPhases = (
+				9612605C2EF2FAC400C7F08C /* Sources */,
+				9612605D2EF2FAC400C7F08C /* Frameworks */,
+				9612605E2EF2FAC400C7F08C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				961260632EF2FAC400C7F08C /* widgetspbgut */,
+			);
+			name = widgetspbgutExtension;
+			productName = widgetspbgutExtension;
+			productReference = 961260602EF2FAC400C7F08C /* widgetspbgutExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		9683202D2ED9DF4F00B9748C /* BonchHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9683203B2ED9DF4F00B9748C /* Build configuration list for PBXNativeTarget "BonchHub" */;
+			buildPhases = (
+				9683202A2ED9DF4F00B9748C /* Sources */,
+				9683202B2ED9DF4F00B9748C /* Frameworks */,
+				9683202C2ED9DF4F00B9748C /* Resources */,
+				9612603E2EF2F6F500C7F08C /* Embed Foundation Extensions */,
+				96EE95392F5755A500FADAC7 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9612606E2EF2FAC500C7F08C /* PBXTargetDependency */,
+				96EE95372F5755A500FADAC7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				968320302ED9DF4F00B9748C /* BonchHub */,
+			);
+			name = BonchHub;
+			packageProductDependencies = (
+				96AB00012F94B0000000B002 /* RLottie */,
+			);
+			productName = BonchHub;
+			productReference = 9683202E2ED9DF4F00B9748C /* BonchHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		96EE952D2F5755A500FADAC7 /* WatchOSWidget Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EE953C2F5755A500FADAC7 /* Build configuration list for PBXNativeTarget "WatchOSWidget Watch App" */;
+			buildPhases = (
+				96EE952A2F5755A500FADAC7 /* Sources */,
+				96EE952B2F5755A500FADAC7 /* Frameworks */,
+				96EE952C2F5755A500FADAC7 /* Resources */,
+				96EE95552F5755E200FADAC7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96EE954F2F5755E200FADAC7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				96EE952F2F5755A500FADAC7 /* WatchOSWidget Watch App */,
+			);
+			name = "WatchOSWidget Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WatchOSWidget Watch App";
+			productReference = 96EE952E2F5755A500FADAC7 /* WatchOSWidget Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		96EE95402F5755E200FADAC7 /* WatchOSWidgetExtensionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EE95512F5755E200FADAC7 /* Build configuration list for PBXNativeTarget "WatchOSWidgetExtensionExtension" */;
+			buildPhases = (
+				96EE953D2F5755E200FADAC7 /* Sources */,
+				96EE953E2F5755E200FADAC7 /* Frameworks */,
+				96EE953F2F5755E200FADAC7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				96EE95442F5755E200FADAC7 /* WatchOSWidgetExtension */,
+			);
+			name = WatchOSWidgetExtensionExtension;
+			packageProductDependencies = (
+			);
+			productName = WatchOSWidgetExtensionExtension;
+			productReference = 96EE95412F5755E200FADAC7 /* WatchOSWidgetExtensionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		968320262ED9DF4F00B9748C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					9612605F2EF2FAC400C7F08C = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					9683202D2ED9DF4F00B9748C = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					96EE952D2F5755A500FADAC7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					96EE95402F5755E200FADAC7 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 968320292ED9DF4F00B9748C /* Build configuration list for PBXProject "BonchHub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 968320252ED9DF4F00B9748C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				96AB00012F94B0000000B003 /* XCLocalSwiftPackageReference "Packages/RLottie" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9683202F2ED9DF4F00B9748C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9683202D2ED9DF4F00B9748C /* BonchHub */,
+				9612605F2EF2FAC400C7F08C /* widgetspbgutExtension */,
+				96EE952D2F5755A500FADAC7 /* WatchOSWidget Watch App */,
+				96EE95402F5755E200FADAC7 /* WatchOSWidgetExtensionExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9612605E2EF2FAC400C7F08C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9683202C2ED9DF4F00B9748C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE952C2F5755A500FADAC7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE953F2F5755E200FADAC7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9612605C2EF2FAC400C7F08C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				961260752EF33C3B00C7F08C /* SharedScheduleManager.swift in Sources */,
+				9686F94E2F575B58000BF370 /* WatchSessionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9683202A2ED9DF4F00B9748C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9686F94D2F575B58000BF370 /* WatchSessionManager.swift in Sources */,
+				961260772EF33C8E00C7F08C /* SharedScheduleManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE952A2F5755A500FADAC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9686F94C2F575B58000BF370 /* WatchSessionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96EE953D2F5755E200FADAC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9612606E2EF2FAC500C7F08C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9612605F2EF2FAC400C7F08C /* widgetspbgutExtension */;
+			targetProxy = 9612606D2EF2FAC500C7F08C /* PBXContainerItemProxy */;
+		};
+		96EE95372F5755A500FADAC7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96EE952D2F5755A500FADAC7 /* WatchOSWidget Watch App */;
+			targetProxy = 96EE95362F5755A500FADAC7 /* PBXContainerItemProxy */;
+		};
+		96EE954F2F5755E200FADAC7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 96EE95402F5755E200FADAC7 /* WatchOSWidgetExtensionExtension */;
+			targetProxy = 96EE954E2F5755E200FADAC7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		961260712EF2FAC500C7F08C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = widgetspbgutExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = widgetspbgut/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = widgetspbgut;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.widgetspbgut;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		961260722EF2FAC500C7F08C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = widgetspbgutExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = widgetspbgut/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = widgetspbgut;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.widgetspbgut;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		968320392ED9DF4F00B9748C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0AC00000000000000000001;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9683203A2ED9DF4F00B9748C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0AC00000000000000000001;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9683203C2ED9DF4F00B9748C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bonchhub;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = BonchHub/BonchHub.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BonchHub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Доступ нужен, чтобы вести в «Календаре» отдельный календарь с парами вашей группы и обновлять его, когда меняется расписание. Другие календари приложение не трогает.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна, чтобы снять фото или видео для сообщения, записи, отзыва или комментария.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Микрофон нужен, чтобы записать звук к видео, которое вы снимаете для сообщения или записи.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Доступ нужен, чтобы сохранять фото и видео из переписки и ленты в «Фото».";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9683203D2ED9DF4F00B9748C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = bonchhub;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = BonchHub/BonchHub.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BonchHub/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Доступ нужен, чтобы вести в «Календаре» отдельный календарь с парами вашей группы и обновлять его, когда меняется расписание. Другие календари приложение не трогает.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Камера нужна, чтобы снять фото или видео для сообщения, записи, отзыва или комментария.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Микрофон нужен, чтобы записать звук к видео, которое вы снимаете для сообщения или записи.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Доступ нужен, чтобы сохранять фото и видео из переписки и ленты в «Фото».";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		96EE953A2F5755A500FADAC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchOSWidget Watch App/WatchOSWidget Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = org.bonchhub.community;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11;
+			};
+			name = Debug;
+		};
+		96EE953B2F5755A500FADAC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchOSWidget Watch App/WatchOSWidget Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = org.bonchhub.community;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11;
+			};
+			name = Release;
+		};
+		96EE95522F5755E200FADAC7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WatchOSWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchOSWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.watchkitapp.WatchOSWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11;
+			};
+			name = Debug;
+		};
+		96EE95532F5755E200FADAC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WatchOSWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 102;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchOSWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bonch Hub";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.9.91;
+				PRODUCT_BUNDLE_IDENTIFIER = org.bonchhub.community.watchkitapp.WatchOSWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		961260702EF2FAC500C7F08C /* Build configuration list for PBXNativeTarget "widgetspbgutExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				961260712EF2FAC500C7F08C /* Debug */,
+				961260722EF2FAC500C7F08C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		968320292ED9DF4F00B9748C /* Build configuration list for PBXProject "BonchHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				968320392ED9DF4F00B9748C /* Debug */,
+				9683203A2ED9DF4F00B9748C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9683203B2ED9DF4F00B9748C /* Build configuration list for PBXNativeTarget "BonchHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9683203C2ED9DF4F00B9748C /* Debug */,
+				9683203D2ED9DF4F00B9748C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EE953C2F5755A500FADAC7 /* Build configuration list for PBXNativeTarget "WatchOSWidget Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EE953A2F5755A500FADAC7 /* Debug */,
+				96EE953B2F5755A500FADAC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EE95512F5755E200FADAC7 /* Build configuration list for PBXNativeTarget "WatchOSWidgetExtensionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EE95522F5755E200FADAC7 /* Debug */,
+				96EE95532F5755E200FADAC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		96AB00012F94B0000000B003 /* XCLocalSwiftPackageReference "Packages/RLottie" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/RLottie;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		96AB00012F94B0000000B002 /* RLottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RLottie;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 968320262ED9DF4F00B9748C /* Project object */;
+}

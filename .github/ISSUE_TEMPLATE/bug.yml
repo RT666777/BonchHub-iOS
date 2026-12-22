@@ -1,0 +1,52 @@
+name: Ошибка / Bug
+description: Что-то работает не так
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Пишите на русском или английском. Уберите с картинок и из логов имена, переписку, логины и пароли.
+        Russian or English. Remove names, messages and credentials from screenshots and logs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел / Area
+      options:
+        - Расписание / Schedule
+        - Навигатор / Campus map
+        - Сообщения / Messages
+        - Лента и профиль / Feed and profile
+        - Задачи и группа / Tasks and group
+        - Дневник и семестр / Diary and semester
+        - Виджеты и Apple Watch / Widgets and Apple Watch
+        - Сборка проекта / Building the project
+        - Другое / Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить / Steps to reproduce
+      description: По шагам, от запуска приложения. Лучше в демо-режиме. / Starting from launch, in demo mode if possible.
+      placeholder: |
+        1. Открыть «Занятия»
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и чего вы ждали / Actual and expected result
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Устройство, iOS, Xcode / Device, iOS, Xcode
+      placeholder: Симулятор iPhone, iOS 18, Xcode 26
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Скриншоты и логи / Screenshots and logs

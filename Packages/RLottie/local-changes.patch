@@ -1,0 +1,91 @@
+diff --git a/src/lottie/lottieitem.cpp b/src/lottie/lottieitem.cpp
+index 7dc6cfb..e8c1666 100644
+--- a/src/lottie/lottieitem.cpp
++++ b/src/lottie/lottieitem.cpp
+@@ -852,7 +852,16 @@ static size_t contentItemCost(model::Object *contentData)
+         if (data->mShape.isStatic()) {
+             return std::max<size_t>(1, data->mShape.value().mPoints.size());
+         }
+-        return size_t(kMaxPolyPoints);
++        // Анимированная форма: точки всех ключевых кадров уже разобраны,
++        // худший случай не нужен — берём самый тяжёлый кадр. Иначе каждая
++        // анимированная форма стоила 1024, и обычный стикер Telegram
++        // (десятки таких форм) выходил за бюджет и терял половину слоёв.
++        size_t points = 1;
++        for (const auto &frame : data->mShape.animation().frames_) {
++            points = std::max(points, frame.value_.start_.mPoints.size());
++            points = std::max(points, frame.value_.end_.mPoints.size());
++        }
++        return points;
+     }
+     default:
+         return 1;
+diff --git a/src/vector/vdrawhelper.cpp b/src/vector/vdrawhelper.cpp
+index b8cb632..d1be134 100644
+--- a/src/vector/vdrawhelper.cpp
++++ b/src/vector/vdrawhelper.cpp
+@@ -759,7 +759,7 @@ void VSpanData::updateSpanFunc()
+     }
+ }
+ 
+-#if !defined(__SSE2__) && !defined(__ARM_NEON__)
++#if !defined(__SSE2__) && (!defined(__ARM_NEON__) || defined(__aarch64__))
+ void memfill32(uint32_t *dest, uint32_t value, int length)
+ {
+     // let compiler do the auto vectorization.
+diff --git a/src/vector/vdrawhelper_common.cpp b/src/vector/vdrawhelper_common.cpp
+index 8a91b0f..a3ba763 100644
+--- a/src/vector/vdrawhelper_common.cpp
++++ b/src/vector/vdrawhelper_common.cpp
+@@ -180,7 +180,7 @@ RenderFuncTable::RenderFuncTable()
+     updateSrc(BlendMode::DestIn, src_DestinationIn);
+     updateSrc(BlendMode::DestOut, src_DestinationOut);
+ 
+-#if defined(__ARM_NEON__)
++#if defined(__ARM_NEON__) && !defined(__aarch64__)
+     neon();
+ #endif
+ #if defined(__SSE2__)
+diff --git a/src/vector/vdrawhelper_neon.cpp b/src/vector/vdrawhelper_neon.cpp
+index 681eabb..df1e2b2 100644
+--- a/src/vector/vdrawhelper_neon.cpp
++++ b/src/vector/vdrawhelper_neon.cpp
+@@ -1,4 +1,4 @@
+-#if defined(__ARM_NEON__)
++#if defined(__ARM_NEON__) && !defined(__aarch64__)
+ 
+ #include "vdrawhelper.h"
+ 
+diff --git a/src/vector/vglobal.h b/src/vector/vglobal.h
+index 0aad7e8..2c2f76a 100644
+--- a/src/vector/vglobal.h
++++ b/src/vector/vglobal.h
+@@ -71,11 +71,9 @@
+ #define VECTOR_FALLTHROUGH
+ #endif
+ 
+-#ifdef LOTTIE_THREAD_SUPPORT
++// Всегда thread_local: разные анимации рисуются параллельно на разных
++// потоках и без встроенного пула rlottie (LOTTIE_THREAD_SUPPORT выключен).
+ #define vthread_local thread_local
+-#else
+-#define vthread_local
+-#endif
+ 
+ #if defined(_MSC_VER)
+     #define V_ALWAYS_INLINE __forceinline
+diff --git a/src/vector/vraster.cpp b/src/vector/vraster.cpp
+index cd99ec5..c71b367 100644
+--- a/src/vector/vraster.cpp
++++ b/src/vector/vraster.cpp
+@@ -524,7 +524,9 @@ public:
+ 
+     static RleTaskScheduler &instance()
+     {
+-        static RleTaskScheduler singleton;
++        // Контур и обводчик — рабочие буферы растеризации: у каждого потока
++        // свои, иначе параллельная отрисовка портит кадры и падает.
++        static thread_local RleTaskScheduler singleton;
+         return singleton;
+     }
+ 

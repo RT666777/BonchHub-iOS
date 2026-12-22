@@ -1,0 +1,4 @@
+SERVICE_URL = https:/$()/api.example.invalid
+// Request a separate client key from the project owner. Bundle values are public.
+SERVICE_HEADER_NAME =
+SERVICE_HEADER_VALUE =

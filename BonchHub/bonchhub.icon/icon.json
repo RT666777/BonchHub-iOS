@@ -1,0 +1,231 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "automatic-gradient": "extended-gray:1.00000,1.00000",
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 1
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 0.3
+          }
+        }
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "automatic-gradient": "extended-gray:0.00000,1.00000",
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 1
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 0.3
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "blend-mode": "normal",
+      "blur-material": null,
+      "hidden": false,
+      "layers": [
+        {
+          "fill-specializations": [
+            {
+              "value": {
+                "automatic-gradient": "extended-gray:0.00000,1.00000",
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 1
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 0.3
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "automatic-gradient": "extended-gray:1.00000,1.00000",
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 1
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 0.3
+                  }
+                }
+              }
+            }
+          ],
+          "hidden": false,
+          "image-name": "hub_text.png",
+          "name": "hub_text",
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -90.5,
+              103.9609375
+            ]
+          }
+        },
+        {
+          "fill-specializations": [
+            {
+              "appearance": "tinted",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:0.40000,0.40000,0.40000,1.00000",
+                  "extended-gray:0.25000,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": -1.545641447368421
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 0.7
+                  }
+                }
+              }
+            }
+          ],
+          "hidden": false,
+          "image-name": "рамка.png",
+          "name": "рамка",
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              -91,
+              103.4609375
+            ]
+          }
+        }
+      ],
+      "lighting": "combined",
+      "opacity": 1,
+      "refractivity": {
+        "depth": 0.776484375,
+        "enabled": true,
+        "strength": 0.7310546875
+      },
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.6
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 1
+      }
+    },
+    {
+      "blur-material": null,
+      "layers": [
+        {
+          "fill-specializations": [
+            {
+              "value": {
+                "automatic-gradient": "display-p3:0.03922,0.03922,0.00000,1.00000",
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": -2.489605402542373
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 0.7
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:0.90000,0.90000,0.90000,1.00000",
+                  "extended-gray:1.00000,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 1
+                  },
+                  "stop": {
+                    "x": 0.48035633992805754,
+                    "y": -1.0959348516949152
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:0.90000,0.90000,0.90000,1.00000",
+                  "extended-gray:1.00000,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 1
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": -2.755429025423729
+                  }
+                }
+              }
+            }
+          ],
+          "glass": true,
+          "image-name": "bonch.png",
+          "name": "bonch",
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              -105.6171875
+            ]
+          }
+        }
+      ],
+      "lighting": "combined",
+      "refractivity": {
+        "depth": 0,
+        "enabled": true,
+        "strength": 0.01578125
+      },
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 2
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}
