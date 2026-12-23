@@ -44,17 +44,23 @@ struct GlobalSearchView: View {
     }
 
     private var backdrop: some View {
+        WinterBackdrop(mood: .backdrop)
+            .mask { backdropMask }
+            .accessibilityHidden(true)
+    }
+
+    private var backdropMask: some View {
         let travel = fieldTravel
         let fieldTop = barFrame.minY + (isExpanded ? 0 : travel ?? 0)
         let rowBottom = barFrame.maxY + (travel ?? 0)
         return VStack(spacing: 0) {
-            Color(.systemGroupedBackground)
+            Color.black
                 .opacity(isExpanded ? 1 : 0)
                 .frame(height: max(0, fieldTop))
-            Color(.systemGroupedBackground)
+            Color.black
                 .frame(height: max(0, rowBottom - fieldTop))
                 .opacity(travel == nil && !isExpanded ? 0 : 1)
-            Color(.systemGroupedBackground)
+            Color.black
                 .opacity(isExpanded ? 1 : 0)
         }
         .frame(maxHeight: .infinity, alignment: .top)
@@ -169,6 +175,7 @@ struct GlobalSearchView: View {
             }
         }
         .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
         .scrollDismissesKeyboard(.immediately)
         .searchResultsBottomEdge()
         .background(
